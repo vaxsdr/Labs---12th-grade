@@ -1,0 +1,8 @@
+ИЗДАДЕН ТОКЕН (първите 40 знака): eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwi...
+  iss                  http://127.0.0.1:8080/realms/mediaprint
+  azp                  h08-test
+  preferred_username   nov.admin
+  realm_access         {'roles': ['default-roles-mediaprint', 'offline_access', 'uma_authorization', 'admins']}
+  iat                  1794990993
+  exp                  1794991293
+  валиден (секунди)     300

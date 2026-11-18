@@ -1,0 +1,13 @@
+[ {
+  "id" : "Ji6FTupO-rAdRFWB50updtrv",
+  "username" : "leaver.test",
+  "userId" : "0c74b921-1e17-4690-b41c-20ebf867dc81",
+  "ipAddress" : "127.0.0.1",
+  "start" : 1794992377000,
+  "lastAccess" : 1794992379000,
+  "rememberMe" : false,
+  "clients" : {
+    "5a553331-ad44-491b-978b-8af4e61af98a" : "account-console"
+  },
+  "transientUser" : false
+} ]
