@@ -1,0 +1,21 @@
+Delivered-To: elizabetdaskalova@gmail.com
+Received: by 2002:a05:6358:51ce:b0:2c9:b5bd:f678 with SMTP id 14csp6147935rwl; Tue, 8 Dec 2026 05:35:03 -0800 (PST)
+X-Received: by 2002:a05:7022:f90c:b0:1ae:b906:7733 with SMTP id a92af1059eb24-1b5d712c6e2mr11409996c88.23.1796736903064; Tue, 08 Dec 2026 05:35:03 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1796736903; cv=none; d=google.com; s=arc-20260327; b=quPisnqFary4JahHXpgH/XzT43rdazMXPq1vT8yMFQArjcrAnFsOQusW07/55dCY19 LUaV3pxtV/llbu7KG3HutfDxXkx9oT4fQktNAztPtY2Y40Z70t3KpEo3JEylUtxp2qZ+ 6KdzmEhJqIs+qHJH36UdLufjO4O/qhRqD3h4PuQ2WpPfcM8zUDJs7bBWDC5KeGye7JFe m5Yg86r07N/cI9flgZYG96zLeQypKstBa3Ul/eBcJ+IkRUoqMmPZZ8deAUM2P16Z+Tz9 8ikgvRUlufKe+MZUUr/cZH7qcQLzGiDrrbcJhxCxg66A8GJqYsuVl9pSd/Xgbk3AISSf NFgA==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327; h=from:mime-version:date:to:message-id:subject :content-transfer-encoding:dkim-signature; bh=MTqAqEf5YSbBqKHfwC+UC8J/OvItlAqTl49wS+PLGn0=; fh=9xjwjPBI3j4lQZ6pLamP3521MTiBjqT5qWtNyjOZDi4=; b=fAQ+YWKlFhgVZhIToqgPzBa7+7GvwtTGetOmmLx6YTa3Cxn2nkSjshPbVy7ZS+yDRm UtG6WxP6uL0/U6XeyukkLSkv6N1upFHzGn8s5zyzPsqZsHwcayQK82H/muN1Vw9BzKSC bpLZGUJ0FH1us3ZO3T+MxkonzTX4EHKBWhKIaBqBAyfj69pEPbG+TSdKxoknQGAg/2uW H6+XkziFhEgFQUDB2eC8I/+AnL0MX2AlP988NxDi0+VilY9LWfrdCOEgxi5lCmwOtMch 43AP76AWtWdzGZ5A/UQZaBjIfnWUOwgq8m39U992kgU+YCw9VnWZMj8pywTKsD00lbmo 1kdQ==; dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com; dkim=pass header.i=@revolut.com header.s=scph0616 header.b=nQVF8LyR; spf=pass (google.com: domain of msprvs1=20802cmlmya4d=bounces-63739@sp-bounce.revolut.com designates 192.174.91.95 as permitted sender) smtp.mailfrom="msprvs1=20802CMLMyA4D=bounces-63739@sp-bounce.revolut.com"; dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=revolut.com
+Return-Path: <msprvs1=20802CMLMyA4D=bounces-63739@sp-bounce.revolut.com>
+Received: from mta-91-95.sparkpostmail.com (mta-91-95.sparkpostmail.com. [192.174.91.95]) by mx.google.com with ESMTPS id a92af1059eb24-1b5d645ab21si46406043c88.61.2026.12.08.05.35.02 for <elizabetdaskalova@gmail.com> (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256); Tue, 08 Dec 2026 05:35:03 -0800 (PST)
+Received-SPF: pass (google.com: domain of msprvs1=20802cmlmya4d=bounces-63739@sp-bounce.revolut.com designates 192.174.91.95 as permitted sender) client-ip=192.174.91.95;
+Authentication-Results: mx.google.com; dkim=pass header.i=@revolut.com header.s=scph0616 header.b=nQVF8LyR; spf=pass (google.com: domain of msprvs1=20802cmlmya4d=bounces-63739@sp-bounce.revolut.com designates 192.174.91.95 as permitted sender) smtp.mailfrom="msprvs1=20802CMLMyA4D=bounces-63739@sp-bounce.revolut.com"; dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=revolut.com
+X-MSFBL: qgoOia+e4bXYBBvIS8xubeRHbRWem0mJgWdYbHPPowk=|eyJzdWJhY2NvdW50X2l kIjoiMCIsImN1c3RvbWVyX2lkIjoiNjM3MzkiLCJyIjoiZWxpemFiZXRkYXNrYWx vdmFAZ21haWwuY29tIiwidGVuYW50X2lkIjoic3BjIiwibWVzc2FnZV9pZCI6IjZ iMTI4NjA3MTg2YmM0NDYyNmVmIn0=
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=revolut.com; s=scph0616; t=1796736902; i=@revolut.com; bh=MTqAqEf5YSbBqKHfwC+UC8J/OvItlAqTl49wS+PLGn0=; h=Content-Type:Subject:Message-ID:To:Date:From:From:To:Cc:Subject: Feedback-Id; b=nQVF8LyR/Nv5N2XEMpLLPLivSKAQCtbQbbFC5AJDWKHS2/kkuMehnO38Ms1Dp31gr 3IRRbNS5z0kknuYNNk9PBXjnIVueLp/Yjfm7PpS4S4xsUMIpytAMpiQ8CGFUOQ18m7 1HW6k8c9MME+GLnJmhEaFJzWGa90XI90aVVjDGgs=
+Received: from [10.90.37.114] ([10.90.37.114]) by i-09d7bd1a2ee7b8d76.mta1vrest.sd.prd.sparkpost (ecelerity 5.3.0.76715 r(msys-ecelerity:tags/5.3.0.53)) with REST id FE/6A-20924-687081B6; Tue, 08 Dec 2026 13:35:02 +0000
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset="UTF-8"
+Subject: Your account statement is available
+Message-ID: <FE.6A.20924.687081B6@i-09d7bd1a2ee7b8d76.mta1vrest.sd.prd.sparkpost>
+To: elizabetdaskalova@gmail.com
+Date: Tue, 08 Dec 2026 13:35:02 +0000
+MIME-Version: 1.0
+From: "Revolut" <no-reply@revolut.com>
