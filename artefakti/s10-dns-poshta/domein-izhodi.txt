@@ -1,0 +1,226 @@
+PS C:\Users\emoda> Resolve-DnsName scph0616._domainkey.revolut.com -Type TXT
+
+Name                                     Type   TTL   Section    Strings
+----                                     ----   ---   -------    -------
+scph0616._domainkey.revolut.com          TXT    73    Answer     {v=DKIM1;,
+                                                                  k=rsa;, h
+                                                                 =sha256;,
+                                                                 p=MIGfMA0G
+                                                                 CSqGSIb3DQ
+                                                                 EBAQUAA4GN
+                                                                 ADCBiQKBgQ
+                                                                 CsTGS1kcgh
+                                                                 656ci23frC
+                                                                 XiE1s699D6
+                                                                 bh5Ob00on+
+                                                                 gaQIuzyLNM
+                                                                 ewFwVJ7Z1a
+                                                                 BLoIQAEPfH
+                                                                 9q08JI3TU7
+                                                                 GS44zM80oB
+                                                                 /iHe77JXV+
+                                                                 v9f+HOFIjd
+                                                                 LAKorqjwbb
+                                                                 vh0aOxbwU9
+                                                                 zv+kffSoyz
+                                                                 efkAtnoMyT
+                                                                 rQWEgbFsDG
+                                                                 vGi2EogdaR
+                                                                 CQIDAQAB;}
+
+
+PS C:\Users\emoda> Resolve-DnsName mail._domainkey.632.775584.En77.sb062.segar2groupraya.my.id -Type TXT
+
+Name                           Type   TTL   Section    NameHost
+----                           ----   ---   -------    --------
+mail._domainkey.632.775584.En7 CNAME  279   Answer     mail._domainkey.sb06
+7.sb062.segar2groupraya.my.id                          2.cfd
+
+Name      : mail._domainkey.sb062.cfd
+QueryType : TXT
+TTL       : 39
+Section   : Answer
+Strings   : {v=DKIM1; h=sha256; k=rsa;  p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AM
+            IIBCgKCAQEA0aQgk3hrL69cCF0Iot+Yr7aRfh149qK6vijhIKTnydsJtHLvcyIz
+            WHy55dKluXRgUTbAJkkrcAkdfND3ldo586O2twFNBprRfr/bWJq2U62rkKM6WWR
+            1UIEksXFAaarPV2RAyHlEInDlD4s6sk6/HAasRqly90rkc1mLSuDP5VdQHGgKO3
+            tN8P, e0mQwmj/plGvBa2jCZwJ/Jxh JrMCoPh/+0XyAlFsDUgpNkjbeQ4THy4D
+            sxJJeTNJjtCdPm3aYzk5rDkCHehC6tDgeGk80oy47W7Wx+Yj7ghzXPZegNQ7x7F
+            Qx3g897sufIucBoSQFeQMGovAvGkQ/YYxVZTTDKXQIDAQAB}
+
+
+
+
+
+PS C:\Users\emoda> Resolve-DnsName sp-bounce.revolut.com -Type TXT
+
+Name                           Type   TTL   Section    NameHost
+----                           ----   ---   -------    --------
+sp-bounce.revolut.com          CNAME  3600  Answer     sparkpostmail.com
+
+Name      : sparkpostmail.com
+QueryType : TXT
+TTL       : 3600
+Section   : Answer
+Strings   : {yahoo-verification-key=3FbuT+COxdPHeqY8GDS1MS5lZ+Y4R0w0MCU5Rmk
+            Gdic=}
+
+
+Name      : sparkpostmail.com
+QueryType : TXT
+TTL       : 3600
+Section   : Answer
+Strings   : {google-site-verification=yCMV3z3BhBaINi0V033HnfTi9xkQjpIZ4DM4y
+            wSlwUs}
+
+
+Name      : sparkpostmail.com
+QueryType : TXT
+TTL       : 3600
+Section   : Answer
+Strings   : {v=spf1 exists:%{i}._spf.sparkpostmail.com ~all}
+
+
+Name      : sparkpostmail.com
+QueryType : TXT
+TTL       : 3600
+Section   : Answer
+Strings   : {202309142210142gjgf5fwokyagxwm41zux4qqpsky7k3ybnkqsbic1mlkhki0
+            he}
+
+
+
+
+PS C:\Users\emoda> Resolve-DnsName sb062.segar2groupraya.my.id -Type TXT
+
+Name                                     Type   TTL   Section    Strings
+----                                     ----   ---   -------    -------
+sb062.segar2groupraya.my.id              TXT    300   Answer     {v=spf1 in
+                                                                 clude:gmai
+                                                                 l.ruggedwr
+                                                                 ap.skin +a
+                                                                  +mx ~all}
+
+
+
+
+
+
+
+
+PS C:\Users\emoda> Resolve-DnsName _dmarc.revolut.com -Type TXT
+
+Name                                     Type   TTL   Section    Strings
+----                                     ----   ---   -------    -------
+_dmarc.revolut.com                       TXT    3600  Answer     {v=DMARC1;
+                                                                  p=quarant
+                                                                 ine; pct=1
+                                                                 00; sp=qua
+                                                                 rantine; r
+                                                                 ua=mailto:
+                                                                 revolut@ru
+                                                                 a.netcraft
+                                                                 .com,mailt
+                                                                 o:dmarc@re
+                                                                 volut.com;
+                                                                  ruf=mailt
+                                                                 o:revolut@
+                                                                 ruf.netcra
+                                                                 ft.com,mai
+                                                                 lto:dmarc@
+                                                                 revolut.co
+                                                                 m;}
+
+
+PS C:\Users\emoda> Resolve-DnsName _dmarc.aztuy.xeg -Type TXT
+Resolve-DnsName : _dmarc.aztuy.xeg : DNS name does not exist
+At line:1 char:1
++ Resolve-DnsName _dmarc.aztuy.xeg -Type TXT
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ResourceUnavailable: (_dmarc.aztuy.xeg:Strin
+   g) [Resolve-DnsName], Win32Exception
+    + FullyQualifiedErrorId : DNS_ERROR_RCODE_NAME_ERROR,Microsoft.DnsClie
+   nt.Commands.ResolveDnsName
+
+
+PS C:\Users\emoda> Resolve-DnsName aztuy.xeg
+Resolve-DnsName : aztuy.xeg : DNS name does not exist
+At line:1 char:1
++ Resolve-DnsName aztuy.xeg
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ResourceUnavailable: (aztuy.xeg:String) [Res
+   olve-DnsName], Win32Exception
+    + FullyQualifiedErrorId : DNS_ERROR_RCODE_NAME_ERROR,Microsoft.DnsClie
+   nt.Commands.ResolveDnsName
+
+
+
+
+-----------------------------------------------------------------------------------------------------------------
+
+
+
+
+
+
+PS C:\Users\emoda> Resolve-DnsName 24chasa.bg -Type MX
+
+Name                                     Type   TTL   Section    NameExchange
+----                                     ----   ---   -------    ----------
+24chasa.bg                               MX     300   Answer     mail.mgb.bg
+
+
+
+
+
+
+
+
+
+PS C:\Users\emoda> Resolve-DnsName 24chasa.bg -Type TXT
+
+Name                                     Type   TTL   Section    Strings
+----                                     ----   ---   -------    -------
+24chasa.bg                               TXT    300   Answer     {v=spf1 mx ip4:193.105.148.8 ip4:83.228.6
+                                                                 1.154 ip4:83.228.61.155 include:spf.email
+                                                                 point.net -all}
+24chasa.bg                               TXT    300   Answer     {google-site-verification=80KoiT4uTE_xIEQ
+                                                                 lf4YhEj20P8PcHkeYLl852uhbLKk}
+
+
+
+
+
+
+PS C:\Users\emoda> Resolve-DnsName _dmarc.24chasa.bg -Type TXT
+
+Name                                     Type   TTL   Section    Strings
+----                                     ----   ---   -------    -------
+_dmarc.24chasa.bg                        TXT    300   Answer     {v=DMARC1; p=quarantine; pct=90; rua=mail
+                                                                 to:cloudflare@mgb.bg}
+
+
+
+
+
+
+PS C:\Users\emoda> Resolve-DnsName 24chasa.bg -Type DS -Server 1.1.1.1
+
+Name                        Type TTL   Section    PrimaryServer               NameAdministrator           SerialNumber
+----                        ---- ---   -------    -------------               -----------------           ------------
+bg                          SOA  10800 Authority  a.nic.bg                    hostmaster.register.bg      2026120821
+
+
+
+
+
+
+
+PS C:\Users\emoda> Resolve-DnsName _mta-sts.24chasa.bg -Type TXT
+Resolve-DnsName : _mta-sts.24chasa.bg : DNS name does not exist
+At line:1 char:1
++ Resolve-DnsName _mta-sts.24chasa.bg -Type TXT
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ResourceUnavailable: (_mta-sts.24chasa.bg:String) [Resolve-DnsName], Win32Exception
+    + FullyQualifiedErrorId : DNS_ERROR_RCODE_NAME_ERROR,Microsoft.DnsClient.Commands.ResolveDnsName
+
